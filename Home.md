@@ -4,7 +4,7 @@ Hello!
 
 With this library you can pick one color frome the next colors:
 BLACK
-BLU
+BLUE
 YELLOW
 GREEN
 RED
